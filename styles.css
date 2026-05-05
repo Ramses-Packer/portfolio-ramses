@@ -1,0 +1,305 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth; /* allows for smooth transitions when scrolling */
+    background-color: lightslategray;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* code for the top bar for information */
+
+/* adjusts the info bubble to fit the top of the page */
+.info-bar {
+    position: fixed;
+    top: 26px;
+    right: 26px;
+    background-color: #333;
+    padding: 10px 24px;
+    border-radius: 60px;
+    z-index: 1000;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+}
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 33px;
+    font-size: .85rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+/* moves the text in the info bubble to make it centered */
+.top-nav a:first-child {
+    margin-left: 0;
+}
+
+/* Creates the front page intro */
+.front-page-profile {
+    display: flex; /* aligns the image and the text together */
+    align-items: center; justify-content: center; /* centers the image and text vertically against each other and in the middle of the screen */
+    flex-direction: row; /* keeps the image and the text horizontal */
+    height: 100vh; /* makes the section fill the screen */
+    gap: 60px; /* spaces the image and the text */
+}
+.face_pic {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%; object-fit: cover; /* puts the image into a circle */
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+.info-text {
+    flex-direction: column; 
+    align-items: flex-start;
+}
+.name-title {
+    font-size: 5rem;
+    margin: 0;
+}
+.desc-title {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+
+/* CSS code for the about section */
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center; /* Vertically centers the text and the photos */
+    min-height: 100vh; /* Fills the entire screen height */
+    padding: 40px 10%; /* Leaves space on the left and right sides */
+    gap: 50px; /* Gap between the text column and the photo column */
+    background-color: #2c3e50; /* A darker shade to contrast the info section */
+}
+.about_text {
+    flex: 1; /* moves the text to the left half */
+    color: white;
+    line-height: 1.6; /* adds space between lines of text */
+}
+.about-text h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #00d4ff;
+}
+.about-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: azure;
+}
+
+/* controls the images as a group */
+.about-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Creates 3 columns for the pictures */
+    gap: 25px;
+    height: 500px;
+    width: 100%;
+}
+/* controls each individual image */
+.gallery-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* crops the photos to fit without squishing the photos */
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.4s ease, border 0.4s ease;
+    border: 3px solid transparent;
+}
+
+.skills-section {
+    margin-top: 30px; /* puts space in between the bio and the skill section */
+}
+.skills-section h3 {
+    font-size: 1.5rem;
+    color: #00d4ff;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #333; /* creates a separation line for the sections */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.skills-list {
+    padding: 0;
+}
+.skills-list li {
+    font-size: 1rem;
+    color: azure;
+    margin-bottom: 10px;
+    padding-left: 25px;
+    position: relative;
+}
+
+
+/* The CSS structure for the Project section */
+.project-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 120px 5%;
+    background-color: lightslategray;
+}
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+    text-transform: uppercase;
+}
+/* Creates the row that the projects will be on */
+.project-section-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Create 3 columns for the projects */
+    gap: 40px;
+    width: 100%;
+    align-items: stretch;
+}
+/* Edits each of the sections for the project information */
+.project-list {
+    background-color: white;
+    border-radius: 20px;
+    border: 2px solid #ccc;
+    border-top: 10px solid #00d4ff;
+    border-bottom: 10px solid #00d4ff;
+    min-height: 350px;
+    transition: transform 0.3s ease;
+    display: flex;
+}
+.project-contents {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.project-contents h3 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+.project-contents p {
+    font-size: 1.3rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* edits the li elements in the project information section */
+.technology-list {
+    list-style-type: square;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+.technology-list li {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+/* edits the project link to make it stay at the bottom of the section block */
+.project-link {
+    display: block;
+    margin-top: auto;
+    padding: 18px;
+    font-size: 1.2rem;
+    border-radius: 12px;
+    background-color: #00d4ff;
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* Hides the information of the project section initially.
+   Connects with Javascript for this process. */
+.project-contents p,
+.project-contents .technology-list,
+.project-contents .project-link {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: all 0.5s ease-in-out;
+    margin: 0;
+}
+/* Creates the "open" state classes that Javascript will activate */
+.project-contents.active p,
+.project-contents.active .technology-list,
+.project-contents.active .project-link {
+    max-height: 2000px !important;
+    opacity: 1 !important;
+    margin-bottom: 20px !important;
+    display: block !important;
+    visibility: visible !important;
+}
+
+/* Allows the title to be clicked */
+.project-contents h3 {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.project-contents h3:hover {
+    color: #00d4ff; /* Will become blue when hovered over */
+}
+
+/* edits the contact section */
+.contact-title {
+    font-size: 2.5rem;
+    color: #00d4ff;
+    margin-bottom: 60px;
+    text-transform: uppercase;
+}
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50%;
+    margin-bottom: 60px;
+}
+
+.form-input {
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #00d4ff;
+    background-color: #2c3e50;
+    color: white;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.form-textarea {
+    height: 150px;
+    resize: none;
+}
+.form-button {
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #00d4ff;
+    color: black;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+.form-button:hover {
+    background-color: white;
+}
+
+.contact-links {
+    display: flex;
+    gap: 40px;
+}
+
+
+/* edits the footer section */
+
+footer {
+    background-color: #111;
+    color: azure;
+    padding: 40px;
+    text-align: center;
+    width: 100%;
+}

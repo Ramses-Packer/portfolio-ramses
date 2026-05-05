@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <!-- Creates the information bar at the top right -->
+        <header class="info-bar">
+            <nav class="top-nav">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <a href="https://github.com/Ramses-Packer">Github</a>
+            </nav>
+        </header>
+
+        <!-- Creates the front profile picture along with name and major -->
+        <section class="front-page-profile">
+            <img class="face_pic" src="images/face_pic.png" alt="Face Picture">
+            <div class="info-text">
+                <h1 class="name-title">Ramses Packer</h1>
+                <h3 class="desc-title">IT | Student | Computer Science Major</h3>
+            </div>
+        </section> 
+
+        <!-- Creates the about section with the paragraph and the list -->
+        <section id="about" class="about-section">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>
+                    I am 19 years old and I was born in San Jose, California. My parents then moved to Elk Grove where I was raised. 
+                    I have an interest in computers, mostly in the world of IT where I started building computers in 2020.
+                    I am in college currently studying for a Bachelor's degree in Computer Science and a minor in Cybersecurity.                
+                </p>
+                <div class="skills-section">
+                    <h3>Technical Skills And Interests</h3>
+                    <ul class="skills-list">
+                        <li>Knows how to build computers</li>
+                        <li>Interested in IT and cybersecurity</li>
+                        <li>Interested in the Hardware side of Technology</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Creates the images for the about section -->
+            <div class="about-gallery">
+                <img class="gallery-img" src="images/winter_pic.jpg" alt="Winter Pic">
+                <img class="gallery-img" src="images/allstar_game_pose.jpg" alt="Football Pose">
+                <img class="gallery-img" src="images/beach_pic.jpg" alt="Beach Pic">
+            </div>
+        </section>
+
+        <!-- Creates the project section -->
+        <section id="projects" class="project-section">
+            <!-- Project Title -->
+            <h2 class="section-title">Projects</h2>
+            <!-- Creates the grid for CSS to control -->
+            <div class="project-section-grid">
+                <!-- Creates the list for CSS to control -->
+                <div class="project-list">
+                    <!-- Creates the project list -->
+                    <div class="project-contents">
+                        <h3>Portfolio</h3>
+                        <p>Developing a profesional portfilio as a demonstration of proficiency in being able to utilize multiple coding laguages simultaneously.</p>
+                        <!-- class is needed for the list to be modified by CSS -->
+                        <ul class="technology-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>Javascript</li>
+                            <li>Node.js</li>
+                        </ul>
+                        <!-- Link to the github repository -->
+                        <a href="https://github.com/Ramses-Packer/Portfolio.git" class="project-link">View Repository</a>
+
+                    </div>
+                </div>
+                
+                <div class="project-list">
+
+                    <div class="project-contents">
+                        <h3>Project 2</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. 
+                        </p>
+                        
+                        <ul class="technology-list">
+                            <li>Placeholder</li>
+                            <li>Placeholder</li>
+                            <li>Placeholder</li>
+                            <li>Placeholder</li>
+                        </ul>
+
+                        <!-- javascript:void(0) is required to make the button do nothing when clicked -->
+                        <a href="javascript:void(0)" class="project-link">Coming Soon</a>
+
+                    </div>
+
+                </div>
+
+                <div class="project-list">
+
+                    <div class="project-contents">
+                        <h3>Project 3</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                        
+                        <ul class="technology-list">
+                            <li>Placeholder</li>
+                            <li>Placeholder</li>
+                            <li>Placeholder</li>
+                            <li>Placeholder</li>
+                        </ul>
+
+                        <!-- javascript:void(0) is required to make the button do nothing when clicked -->
+                        <a href="javascript:void(0)" class="project-link">Coming Soon</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+
+            <h2 class="contact-title">Contact Me</h2>
+
+            <!-- Creates the contact form -->
+            <form class="contact-form">
+
+                <!-- Name input field -->
+                <input type="text" placeholder="Your Name" class="form-input">
+
+                <!-- Email input field -->
+                <input type="email" placeholder="Your Email" class="form-input">
+
+                <!-- Message input field -->
+                <textarea placeholder="Your Message" class="form-input form-textarea"></textarea>
+
+                <!-- Submit button -->
+                <button type="submit" class="form-button">Send Message</button>
+
+            </form>
+
+            <!-- Contact links at the bottom -->
+            <div class="contact-links">
+                <a href="mailto:ramsespacker2006@gmail.com" class="email">ramsespacker2006@gmail.com</a>
+                <a href="https://www.linkedin.com/in/ramses-packer-880b813a9/" class="email">LinkedIn</a>
+            </div>
+
+
+        </section>
+
+        <!-- Creates the footer section -->
+        <footer>
+            <div class="footer-section">
+            <p>Copyright &copy; 2026 Ramses Packer</p>
+            <p>Visitors: <span id="visitor-count">loading...</span></p>
+            </div>
+        </footer>
+
+        <!-- Loads the Javascript for the interactability -->
+        <script src="script.js"></script>
+
+    </body>
+</html>
